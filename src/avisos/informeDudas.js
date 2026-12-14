@@ -45,11 +45,11 @@ export async function construirInformeDudas(conversaciones, { desde, hasta }) {
         content: `Estos son los mensajes que escribieron ${personas} personas por MD esta semana (solo lo que escribieron ellas, sin nombres).
 
 Haz un informe con estas secciones:
-1. PREGUNTAS Y DUDAS MÁS FRECUENTES: agrupa las que se repiten, de más a menos frecuente, indicando cuántas personas aproximadamente. Para cada una, 1-2 frases tal y como las escribieron (literales y anónimas: quita nombres, ciudades o datos que identifiquen).
-2. MIEDOS Y CREENCIAS QUE SE REPITEN (por ejemplo, "esto no es para mí", "ya lo he probado todo", "no tengo tiempo").
-3. OBJECIONES Y FRENOS (precio, tiempo, desconfianza, ya probó de todo…).
-4. CÓMO DESCRIBEN SU PROBLEMA CON SUS PROPIAS PALABRAS: expresiones literales que sirvan para ganchos y titulares.
-5. IDEAS DE CONTENIDO: entre 5 y 8 ideas concretas, cada una con formato (reel, carrusel o historia), un gancho para los primeros 3 segundos y qué duda responde.
+1. FRASES PARA TITULARES: entre 10 y 20 frases copiadas LITERALMENTE de los mensajes, tal y como las escribieron (mismas palabras, sin corregir ni reescribir; solo puedes recortar el principio o el final de la frase y quitar nombres, ciudades o datos que identifiquen). Elige las que funcionarían solas como titular o gancho de un reel o carrusel: las que expresan un problema, un miedo, una frustración o un deseo de forma potente y con la que otras personas en su situación se sentirían identificadas. Una por línea, entre comillas, y detrás, entre paréntesis, en 2-4 palabras de qué va. Si no hay ninguna frase que valga, dilo en una línea; no rellenes con frases flojas ni inventadas.
+2. PREGUNTAS Y DUDAS MÁS FRECUENTES: agrupa las que se repiten, de más a menos frecuente, indicando cuántas personas aproximadamente. Para cada una, 1-2 frases tal y como las escribieron (literales y anónimas).
+3. MIEDOS Y CREENCIAS QUE SE REPITEN (por ejemplo, "esto no es para mí", "ya lo he probado todo", "no tengo tiempo").
+4. OBJECIONES Y FRENOS (precio, tiempo, desconfianza, ya probó de todo…).
+5. IDEAS DE CONTENIDO: entre 5 y 8 ideas concretas, cada una con formato (reel, carrusel o historia), un gancho para los primeros 3 segundos y qué duda responde. Cuando puedas, usa como gancho una de las frases de la sección 1.
 
 No inventes nada que no salga de los mensajes. Si una sección no tiene material suficiente, dilo en una línea. Si hay pocas personas, el informe puede ser corto.
 

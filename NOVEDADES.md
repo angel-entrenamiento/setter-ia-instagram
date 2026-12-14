@@ -2,6 +2,11 @@
 
 Lo que trae cada versión, de la más nueva a la más antigua. Cuando hay una entrada nueva, tu setter te avisa por email y la verás en tu panel → Ajustes → Actualizaciones.
 
+## 2026-12-14 · Frases para titulares en el informe de los jueves
+- El email de los jueves con las dudas de la semana empieza ahora con **«Frases para titulares»**: entre 10 y 20 frases copiadas tal cual de lo que te escriben los leads, elegidas para usarlas como gancho o titular de tus reels y carruseles.
+- Las ideas de contenido del mismo email usan esas frases como gancho cuando encajan.
+- El paso «Completar el conocimiento» de Inicio ya se marca en verde cuando no quedan huecos [RELLENAR]. Antes contaba como hueco la nota de ayuda del principio de «Reglas del asistente» y nunca llegaba a cero.
+
 ## 2026-11-11 · Personas que sigues: añadir a mano ya no borra la lista
 - Lo que escribes a mano en «Personas que sigues» ahora se **suma** a la lista; antes la sustituía entera.
 - El archivo de Instagram (following.json) sigue sustituyendo la lista, y ahora te pide confirmación.

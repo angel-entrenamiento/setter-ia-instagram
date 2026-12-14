@@ -96,9 +96,18 @@ export function restaurarAnterior(archivo) {
 export const hayAnterior = (archivo) => almacen?.ajuste(`conocimiento_anterior:${archivo}`) != null;
 export const fechaSeccion = (archivo) => almacen?.ajuste(`conocimiento_fecha:${archivo}`) ?? null;
 
+/** Cuántos huecos "[RELLENAR…]" quedan en un texto. Las notas de ayuda (líneas que empiezan por «>») no cuentan. */
+export function contarHuecos(texto) {
+  const sinNotas = String(texto ?? "")
+    .split(/\r?\n/)
+    .filter((l) => !l.trimStart().startsWith(">"))
+    .join("\n");
+  return (sinNotas.match(/\[RELLENAR/gi) ?? []).length;
+}
+
 /** Cuántos huecos "[RELLENAR…]" quedan en cada sección. */
 export function huecosPorRellenar(archivo) {
-  return (leerSeccion(archivo).match(/\[RELLENAR/gi) ?? []).length;
+  return contarHuecos(leerSeccion(archivo));
 }
 
 export function todoElConocimiento() {
